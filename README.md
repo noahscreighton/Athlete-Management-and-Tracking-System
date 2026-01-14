@@ -87,4 +87,4 @@ These triggers help maintain **data consistency and automation** without manual 
 
 ### Using Command Line
 ```bash
-mysql -u root -p < DB4-athletemgmtsystem.sql
+mysql -u root -p < athletemgmtsystem.sql
